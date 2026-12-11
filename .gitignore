@@ -24,6 +24,7 @@ Thumbs.db
 # Keras Tuner generated results
 kt_task*/
 .kt_results/
+my_dir*/
 
 # Python generated files
 __pycache__/
